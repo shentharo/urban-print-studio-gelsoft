@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#B6FF00" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0A0B0E" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="380" fill="#0A0B0E"/>
+  <rect width="600" height="380" fill="url(#bg)"/>
+  <g opacity="0.12" stroke="#B6FF00" stroke-width="1">
+    <line x1="0" y1="95" x2="600" y2="95"/><line x1="0" y1="190" x2="600" y2="190"/><line x1="0" y1="285" x2="600" y2="285"/>
+    <line x1="150" y1="0" x2="150" y2="380"/><line x1="300" y1="0" x2="300" y2="380"/><line x1="450" y1="0" x2="450" y2="380"/>
+  </g>
+  <path d="M95 155 L245 155 L260 136 L390 136 L390 155 L495 155 L495 180 L390 180 L375 205 L260 205 L245 285 L220 282 L232 205 L195 205 L180 268 L155 268 L168 205 L95 205 Z" fill="#1A1E26" stroke="#B6FF00" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="490" cy="168" r="8" fill="#B6FF00" opacity="0.85"/>
+  <rect x="24" y="24" width="160" height="26" rx="4" fill="#B6FF00" fill-opacity="0.16" stroke="#B6FF00" stroke-opacity="0.5"/>
+  <text x="36" y="41" fill="#B6FF00" font-family="monospace" font-size="12" font-weight="bold">SPEEDQB DSG</text>
+</svg>

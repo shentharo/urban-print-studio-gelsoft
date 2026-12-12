@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0A0B0E" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="380" fill="#0A0B0E"/>
+  <rect width="600" height="380" fill="url(#bg)"/>
+  <g opacity="0.12" stroke="#DC2626" stroke-width="1">
+    <line x1="0" y1="95" x2="600" y2="95"/><line x1="0" y1="190" x2="600" y2="190"/><line x1="0" y1="285" x2="600" y2="285"/>
+    <line x1="150" y1="0" x2="150" y2="380"/><line x1="300" y1="0" x2="300" y2="380"/><line x1="450" y1="0" x2="450" y2="380"/>
+  </g>
+  <path d="M82 156 L252 156 L270 138 L420 138 L420 158 L525 158 L525 178 L420 178 L402 204 L270 204 L252 272 L226 270 L238 204 L198 204 L182 268 L155 268 L168 204 L82 204 L60 228 L60 148 Z" fill="#1A1E26" stroke="#DC2626" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="490" cy="168" r="8" fill="#DC2626" opacity="0.85"/>
+  <rect x="24" y="24" width="160" height="26" rx="4" fill="#DC2626" fill-opacity="0.16" stroke="#DC2626" stroke-opacity="0.5"/>
+  <text x="36" y="41" fill="#DC2626" font-family="monospace" font-size="12" font-weight="bold">CQB AEG 11.1V</text>
+</svg>
